@@ -60,7 +60,7 @@ OpenCode will automatically download and cache the Skill. No MCP server required
 ```bash
 mkdir -p .opencode/skills/reality-driven-iteration
 curl -o .opencode/skills/reality-driven-iteration/SKILL.md \
-  https://raw.githubusercontent.com/liuhengyuan666/reality-driven-iteration/main/SKILL.md
+  https://raw.githubusercontent.com/liuhengyuan666/reality-driven-iteration/main/reality-driven-iteration/SKILL.md
 ```
 
 ### Global Install
@@ -68,7 +68,7 @@ curl -o .opencode/skills/reality-driven-iteration/SKILL.md \
 ```bash
 mkdir -p ~/.config/opencode/skills/reality-driven-iteration
 curl -o ~/.config/opencode/skills/reality-driven-iteration/SKILL.md \
-  https://raw.githubusercontent.com/liuhengyuan666/reality-driven-iteration/main/SKILL.md
+  https://raw.githubusercontent.com/liuhengyuan666/reality-driven-iteration/main/reality-driven-iteration/SKILL.md
 ```
 
 ---
@@ -111,10 +111,11 @@ When activated, the agent executes the pyramid **bottom-up** (most fundamental f
 
 ```text
 reality-driven-iteration/
-├── README.md          # This file
-├── LICENSE            # MIT License
-├── index.json         # OpenCode skill discovery index
-└── SKILL.md           # ⭐ Agent SOP — core behavioral contract
+├── README.md                          # This file
+├── LICENSE                            # MIT License
+├── index.json                         # OpenCode skill discovery index
+└── reality-driven-iteration/          # Skill directory
+    └── SKILL.md                       # ⭐ Agent SOP — core behavioral contract
 ```
 
 This is a lightweight, single-file skill. No runtime dependencies, no MCP server.
