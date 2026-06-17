@@ -215,7 +215,7 @@ Agent 必须识别并拦截以下典型的"解释驱动开发"陷阱：
 
 ## 10. Debug Pyramid 逆向排查法（底层执行手册）
 
-当系统出现具体 Bug 或异常时，在 Evidence Gate 之下执行以下排查：
+当系统出现具体 Bug 或异常时，在完成第1-4节（Verify Reality → Verify Measurement → Verify Causality → Change One Thing）的认知审计后，进入以下 Debug Pyramid 逐层执行排查。Pyramid 三层分别对应第2节（现实检查）、第3节（测量检查）、第5节（隔离修改）的落地执行细节。
 
 ### 步骤 1：验证假设与实现（Assumption & Implementation Check）
 - 检查配置、接口、状态机。代码真的实现了设计吗？
