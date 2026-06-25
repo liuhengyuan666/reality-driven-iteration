@@ -1,7 +1,7 @@
 # Reality-Driven Iteration
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/spec-2.0.0-green.svg)](https://github.com/liuhengyuan666/reality-driven-iteration)
+[![Version](https://img.shields.io/badge/spec-2.0.1-green.svg)](https://github.com/liuhengyuan666/reality-driven-iteration)
 
 > **Do not optimize on explanations. Optimize only on evidence.**
 >

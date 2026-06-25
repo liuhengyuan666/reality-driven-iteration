@@ -1,13 +1,6 @@
 ---
 name: reality-driven-iteration
-description: |
-  当软件工程、项目开发、代码Debug陷入异常，或用户盲目要求“优化/重构”某个功能，
-  亦或在Vibe Coding中遭遇未知错误时自动触发。该技能引导Agent建立 Evidence-First
-  的认知框架，阻止基于解释而非证据的无效优化。WHEN: "debug", "optimize", "refactor",
-  "fix this", "性能优化", "代码重构", "为什么报错了", "运行失败", "vibe coding error",
-  "调参数", "改权重", "提高指标".
-  ACTIVATES: Verify Reality → Verify Measurement → Verify Causality → Change One Thing →
-  Build Knowledge → Freeze And Observe.
+description: "When debugging, optimization, or refactoring requests appear, this skill enforces an Evidence-First cognitive framework. Prevents blind changes by requiring reality verification before any code modification. Triggers: debug, optimize, refactor, fix this, performance tuning, parameter adjustment, error investigation."
 license: MIT
 compatibility: opencode
 metadata:

@@ -2,7 +2,7 @@
   "skills": [
     {
       "name": "reality-driven-iteration",
-      "description": "Agent cognitive guard for debugging and optimization. Prevents blind refactoring by enforcing reality validation before any code change. Activates automatically when agent encounters errors, exceptions, or user requests for 'optimization'.",
+      "description": "When debugging, optimization, or refactoring requests appear, this skill enforces an Evidence-First cognitive framework. Prevents blind changes by requiring reality verification before any code modification. Triggers: debug, optimize, refactor, fix this, performance tuning, parameter adjustment, error investigation.",
       "files": [
         "SKILL.md"
       ]
